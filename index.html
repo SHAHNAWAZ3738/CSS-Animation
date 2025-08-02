@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Tektur:wght@400..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+      }
+      .heroimg {
+        height: 75vh;
+        background: url(hero.jpg);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        position: relative;
+      }
+
+      .heroimg > div > h1 {
+        position: absolute;
+        top: 180px;
+        left: 470px;
+        font-size: 45px;
+        color: rgb(234, 211, 37);
+      }
+      .heroimg > div > p {
+        text-align: center;
+        padding-top: 260px;
+        font-size: 20px;
+        color: rgb(163, 179, 193);
+      }
+
+      .heroimg > div > button {
+        height: 50px;
+        width: 150px;
+        background-color: green;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        position: absolute;
+        bottom: 130px;
+        left: 630px;
+      }
+
+      .section1 {
+        height: 50vh;
+        position: relative;
+      }
+
+      .top > h2 {
+        font-size: 34px;
+        position: absolute;
+        top: 50px;
+        left: 460px;
+        color: rgb(39, 64, 80);
+      }
+      .top > p {
+        text-align: center;
+        padding-top: 115px;
+      }
+
+      .bottom {
+        display: flex;
+        position: relative;
+        margin-top: 30px;
+      }
+
+      .bottom-child1 {
+        height: 250px;
+        width: 250px;
+
+        position: absolute;
+
+        left: 250px;
+      }
+
+      .bottom-child2 {
+        height: 250px;
+        width: 250px;
+        position: absolute;
+
+        left: 590px;
+      }
+
+      .bottom-child3 {
+        height: 250px;
+        width: 250px;
+        position: absolute;
+
+        right: 250px;
+      }
+      .bottom-h4 {
+        font-weight: 600;
+        font-size: 17px;
+        color: rgb(39, 64, 80);
+      }
+
+      .child-p {
+        font-size: 12px;
+      }
+
+      .section2 {
+        height: 100vh;
+        background-color: #e4dfdf;
+      }
+
+      .section2-top > h2 {
+        text-align: center;
+        padding-top: 60px;
+        font-weight: 600;
+        font-size: 35px;
+        color: rgb(42, 58, 84);
+      }
+
+      .section2-top > p {
+        text-align: center;
+        margin-top: 15px;
+        font-size: 15px;
+        font-weight: 300;
+        color: rgb(42, 58, 84);
+      }
+
+      .section2-mid {
+        display: flex;
+      }
+
+      .mid-left {
+        background-color: #ffffff;
+        height: 330px;
+        width: 450px;
+        margin-top: 60px;
+        margin-left: 300px;
+        overflow: hidden;
+        transition: all 1s ease;
+      }
+      .mid-left:hover {
+        border-radius: 35px;
+      }
+
+      .mid-right {
+        background-color: #ffffff;
+        height: 330px;
+        width: 450px;
+        margin-top: 60px;
+        margin-left: 50px;
+        overflow: hidden;
+        transition: all 1s ease;
+      }
+      .mid-right:hover {
+        border-radius: 35px;
+      }
+
+      .midleft-img {
+        width: 450px;
+        height: 270px;
+      }
+      .midright-img {
+        width: 450px;
+        height: 270px;
+      }
+
+      .midleftright-p1 {
+        text-align: center;
+        font-weight: 500;
+        color: rgb(42, 58, 84);
+      }
+      .midleftright-p2 {
+        text-align: center;
+        font-weight: 300;
+        font-size: 14px;
+        color: rgb(48, 58, 75);
+      }
+      .bottom {
+        margin-top: 55px;
+      }
+      .bottom-img1 {
+        width: 220px;
+        height: 170px;
+        margin-left: 300px;
+        transition: all 1s ease;
+      }
+
+      .bottom-img1:hover {
+        border-radius: 30px;
+      }
+
+      .bottom-img2 {
+        width: 220px;
+        height: 170px;
+        margin-left: 10px;
+        transition: all 1s ease;
+      }
+      .bottom-img2:hover {
+        border-radius: 30px;
+      }
+
+      .bottom-img3 {
+        width: 220px;
+        height: 170px;
+        margin-left: 52px;
+        transition: all 1s ease;
+      }
+
+      .bottom-img3:hover {
+        border-radius: 30px;
+      }
+
+      .bottom-img4 {
+        width: 220px;
+        height: 170px;
+        margin-left: 10px;
+        transition: all 1s ease;
+      }
+
+      .bottom-img4:hover {
+        border-radius: 30px;
+      }
+      .footer {
+        height: 40vh;
+      }
+      .footer > h1 {
+        font-weight: 500;
+        text-align: center;
+        padding-top: 80px;
+        color: rgb(48, 58, 75);
+      }
+      .footer > p {
+        text-align: center;
+        color: rgb(48, 58, 75);
+        font-weight: 300;
+      }
+
+      .footer-btn {
+        width: 100px;
+        height: 40px;
+        border-radius: 5px;
+        border: none;
+        color: white;
+        background-color: rgb(79, 135, 79);
+        font-size: 11px;
+        font-weight: 500;
+        margin: 45px 0 0 660px;
+        transition: all 1s ease;
+      }
+
+      .footer-btn:hover {
+        background-color: rgb(214, 76, 76);
+      }
+    </style>
+
+    <!-- HTML CODE  -->
+  </head>
+  <body>
+    <header>
+      <div class="heroimg">
+        <div>
+          <h1>MADE FOR DESIGNERS</h1>
+          <p>
+            Create your online portfolio in minuteswith the professionally and
+            lovingly design REEN website templet. <br />
+            customize your site with versatile and easy to use feature.
+          </p>
+        </div>
+        <div><button>GET STARTED NOW</button></div>
+      </div>
+    </header>
+
+    <section>
+      <div class="section1">
+        <div class="top">
+          <h2>Beautiful. Clean. Responsive.</h2>
+          <p>
+            REEN is a high quality solutions for those who want a beautyful
+            websitein on time. <br />
+            It's fully Responsive and will adapt itself to any mobile device
+            iPad, iPhone, <br />
+            Android, it doesn't matter. Your content look its absolute best.
+          </p>
+        </div>
+        <div class="bottom">
+          <div class="bottom-child1">
+            <h4 class="bottom-h4">Passion</h4>
+            <p class="child-p">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis
+              quo velit recusandae delectus culpa officiis iure iusto non et!
+              Quos quae fugit ratione laudantium ab, quam itaque mollitia labore
+              sapiente qui officiis,
+            </p>
+          </div>
+          <div class="bottom-child2">
+            <h4 class="bottom-h4">Creativity</h4>
+            <p class="child-p">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis
+              quo velit recusandae delectus culpa officiis iure iusto non et!
+              Quos quae fugit ratione laudantium ab, quam itaque mollitia labore
+              sapiente qui officiis,
+            </p>
+          </div>
+          <div class="bottom-child3">
+            <h4 class="bottom-h4">Quality</h4>
+            <p class="child-p">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis
+              quo velit recusandae delectus culpa officiis iure iusto non et!
+              Quos quae fugit ratione laudantium ab, quam itaque mollitia labore
+              sapiente qui officiis,
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section2">
+        <div class="section2-top">
+          <h2>Check out our leatest work</h2>
+          <p>
+            Magnis modipsae que voloratati andigen daepeditem quiate re porem
+            aut labor.
+          </p>
+        </div>
+
+        <div class="section2-mid">
+          <div class="mid-left">
+            <img class="midleft-img" src="book.jpg" alt="" />
+            <p class="midleftright-p1">Grand motel gets an identity brushup</p>
+            <p class="midleftright-p2">Identity</p>
+          </div>
+
+          <div class="mid-right">
+            <img class="midright-img" src="cdplayer.jpg" alt="" />
+            <p class="midleftright-p1">Fresh branding for a creative startup</p>
+            <p class="midleftright-p2">Identity</p>
+          </div>
+        </div>
+
+        <div class="bottom">
+          <img class="bottom-img1" src="coffee.jpg" alt="" />
+          <img class="bottom-img2" src="ball.jpg" alt="" />
+          <img class="bottom-img3" src="sea.jpg" alt="" />
+          <img class="bottom-img4" src="motel.jpg" alt="" />
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer">
+        <h1>Want to work with us?</h1>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae sint
+          optio <br />
+          officiis fuga nostrum? Delectus incidunt mollitia
+        </p>
+
+        <button class="footer-btn">GET IN TOUCH</button>
+      </div>
+    </footer>
+  </body>
+</html>
